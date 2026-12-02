@@ -1,0 +1,30 @@
+{
+  "source": "https://taskmarket.internetcourt.org/completed.json",
+  "caseId": "0xfba0f27c40194a9e99b9a25fe8e6f265b65fc6f6e64bbac66ee9c7fab4d1eaf1",
+  "paymentNetwork": "tempo-testnet",
+  "rulingNetwork": "bradbury-testnet",
+  "brief": "Check a two-line stock report. This testnet claim has two separately priced milestones.\nMilestone: 0.70 OUSD | The delivered report explicitly shows the calculation 9 + 4 = 13 for sealed boxes.\nMilestone: 0.30 OUSD | The delivered report explicitly gives the receiving bay code B-19.",
+  "verdict": "partial",
+  "rulings": [
+    {
+      "milestone": "milestone-1",
+      "rubric": "The delivered report explicitly shows the calculation 9 + 4 = 13 for sealed boxes.",
+      "result": "approve",
+      "reason": "The report explicitly states 'Sealed boxes received: 9 + 4 = 13,' which directly satisfies the milestone requirement.",
+      "tx": "0x1f123017b33ea6c1337cb859956c89643fc190951bde557ba9d9d7e4a4baece7"
+    },
+    {
+      "milestone": "milestone-2",
+      "rubric": "The delivered report explicitly gives the receiving bay code B-19.",
+      "result": "reject",
+      "reason": "The submission only contains 'Sealed boxes received: 9 + 4 = 13.' It does not explicitly give the receiving bay code B-19, which is the sole requirement for this milestone. Therefore, the milestone is failed.",
+      "tx": "0x2cc5b3c3c7247161115313ce4c540ff2360af6efeddfdc25cc4e1123f860f19e"
+    }
+  ],
+  "marketDispute": null,
+  "settlementTransaction": "0xd63058f789d1865cd500d0f9db68952fd7eda8b30d754315de22974498af16a1",
+  "settlementBaseUnitsByRole": {
+    "worker": 700000,
+    "buyer_refund": 300000
+  }
+}
